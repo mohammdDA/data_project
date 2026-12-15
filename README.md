@@ -17,7 +17,7 @@ View my notebook with detailed steps here:
 
 [2_Skill_Demand.ipynb](final_project\02_skill_count.ipynb)
 
-### Visualize Data
+### Visualize Data  
 
 ```python
 fig, ax= plt.subplots(len(job_titles), 1)
