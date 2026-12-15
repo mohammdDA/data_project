@@ -15,7 +15,7 @@ targeting.
 
 View my notebook with detailed steps here:
 
-[2_Skill_Demand.ipynb](final_project\02_skill_count.ipynb)
+[02_skill_count.ipynb](final_project/02_skill_count.ipynb)
 
 ### Visualize Data  
 
